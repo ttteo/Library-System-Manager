@@ -1,0 +1,95 @@
+[
+    {
+        "annoPubblicazione": 2008,
+        "description": "Con la sorpresa di tutti, compreso lui stesso, Po, un panda sovrappeso e impacciato, viene scelto come protettore della Valle della Pace. Presto la sua idoneità sarà messa alla prova dall’arrivo dell’arcinemico della valle.",
+        "durata": 132,
+        "genere": "Comedy",
+        "photoPath": ":/film/img/kung_fu_panda",
+        "regista": "Mark Osborne, John Stevenson",
+        "title": "Kung Fu Panda",
+        "type": "Film"
+    },
+    {
+        "annoPubblicazione": 1999,
+        "description": "Un impiegato insonne e un fabbricante di sapone dal fare spensierato danno vita a un club di combattimenti clandestini che presto si trasforma in molto di più.",
+        "durata": 219,
+        "genere": "Thriller",
+        "photoPath": ":/film/img/fight_club.png",
+        "regista": "David Fincher",
+        "title": "Fight Club",
+        "type": "Film"
+    },
+    {
+        "annoPubblicazione": 1972,
+        "cantante": "Lucio Battisti",
+        "description": "Brano musicale scritto nel 1972 da Lucio Battisti e Mogol. È stato pubblicato come ultima traccia dell'omonimo album. ",
+        "durata": 500,
+        "genere": "Pop",
+        "photoPath": ":/musica/img/il_mio_canto_libero",
+        "title": "Il mio canto libero",
+        "type": "Musica"
+    },
+    {
+        "annoPubblicazione": 2024,
+        "cantante": "Royal Otis",
+        "description": "Durante la settimana di rilevamento conclusasi il 10 agosto 2024, la canzone ha debuttato al numero 94 della Hot 100. Segna la loro prima apparizione in classifica Hot 100.",
+        "durata": 306,
+        "genere": "Pop",
+        "photoPath": ":/musica/img/linger",
+        "title": "Linger (Sirius MX)",
+        "type": "Musica"
+    },
+    {
+        "annoPubblicazione": 2021,
+        "cantante": "Drake",
+        "description": "In “Yebba’s Heartbreak,” Drake recluta la vincitrice del Grammy YEBBA, cantante e autrice, per un interludio romantico.",
+        "durata": 214,
+        "genere": "R&B",
+        "photoPath": ":/musica/img/yebba.png",
+        "title": "Yebba's Heartbreak",
+        "type": "Musica"
+    },
+    {
+        "annoPubblicazione": 2025,
+        "autori": [
+            "Giuseppe Cruciani",
+            "David Parenzo"
+        ],
+        "durata": 3600,
+        "giornoPubblicazione": "2025-04-14",
+        "photoPath": ":/podcast/img/la_zanzara",
+        "puntata": 42,
+        "title": "La Zanzara",
+        "type": "Podcast"
+    },
+    {
+        "annoPubblicazione": 2025,
+        "autori": [
+            "Il Sole 24Ore"
+        ],
+        "durata": 3600,
+        "giornoPubblicazione": "2025-04-14",
+        "photoPath": ":/podcast/img/thats_america",
+        "puntata": 42,
+        "title": "That's America",
+        "type": "Podcast"
+    },
+    {
+        "annoPubblicazione": 2023,
+        "autore": "A. Smith",
+        "description": "Il caso Zelensky",
+        "nomeRivista": "New York Times",
+        "photoPath": ":/articoli/img/zelensky_nyt",
+        "title": "Ukraine’s Unlikely Hero: From Comedian to Commander-in-Chief",
+        "type": "ArticoloPolitico"
+    },
+    {
+        "annoPubblicazione": 1997,
+        "autore": "Fareed Zakaria",
+        "description": "Zakaria analizza il fenomeno delle “democrazie illiberali”, in cui governi eletti, pur mantenendo le apparenze democratiche, restringono progressivamente libertà civili e pluralismo, minacciando l’ordine liberale.",
+        "nomeRivista": "Washington Post",
+        "photoPath": ":/articoli/img/rise_of_illiberal_democracy",
+        "title": "The Rise of Illiberal Democracy",
+        "type": "ArticoloPolitico"
+    }
+]

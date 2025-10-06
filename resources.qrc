@@ -1,0 +1,40 @@
+<RCC>
+    <qresource prefix="/film">
+        <file>img/inception</file>
+        <file>img/kung_fu_panda.png</file>
+        <file>img/fight_club.png</file>
+        <file>img/schindler_list</file>
+        <file>img/suspiria</file>
+    </qresource>
+    <qresource prefix="/musica">
+        <file>img/violent_crimes</file>
+        <file>img/yebba.png</file>
+        <file>img/linger</file>
+        <file>img/la_canzone_del_sole</file>
+        <file>img/il_mio_canto_libero</file>
+    </qresource>
+    <qresource prefix="/logo">
+        <file>img/book_logo</file>
+        <file>img/film_logo</file>
+        <file>img/podcast_logo</file>
+        <file>img/music_logo</file>
+        <file>img/add_logo</file>
+        <file>img/remove_logo</file>
+        <file>img/edit_logo</file>
+    </qresource>
+    <qresource prefix="/podcast">
+        <file>img/book_logo</file>
+        <file>img/thats_america</file>
+        <file>img/pulp_podcast</file>
+        <file>img/The_Joe_Rogan_Experience</file>
+        <file>img/la_zanzara</file>
+    </qresource>
+    <qresource prefix="/articoli">
+        <file>img/china_political_turn</file>
+        <file>img/rise_of_illiberal_democracy</file>
+        <file>img/zelensky_nyt</file>
+        <file>img/genome</file>
+        <file>img/deep</file>
+        <file>img/The_hallmarks_of_cancer</file>
+    </qresource>
+</RCC>

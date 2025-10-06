@@ -1,0 +1,76 @@
+# Qt-specific
+*.pro.user
+*.pro.user.*
+*.qbs.user
+*.qbs.user.*
+*.moc
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+*.qmlc
+*.jsc
+Makefile*
+*build-*
+*.autosave
+
+# Qt build directories
+build/
+build-*/
+debug/
+release/
+Debug/
+Release/
+
+# C++ objects and libs
+*.slo
+*.lo
+*.o
+*.a
+*.la
+*.lai
+*.so
+*.so.*
+*.dll
+*.dylib
+*.exe
+*.out
+*.app
+
+# Qt configuration files
+.qmake.cache
+.qmake.stash
+
+# IDE specific
+.vscode/
+.idea/
+*.code-workspace
+.DS_Store
+Thumbs.db
+
+# Compiled binary
+Library_System_Manager
+Library_System_Manager.exe
+
+# Generated files
+*.autosave
+*.user
+*~
+
+# Qt Creator
+*.creator
+*.creator.user
+*.includes
+*.files
+*.config
+
+# Documentation build
+html/
+latex/
+*.pdf.backup
+
+# Temporary files
+*.swp
+*.swo
+*~
+.#*
